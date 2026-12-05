@@ -1,0 +1,9 @@
+{
+  "player": { "file": "player.png", "fit": "Drawn ART_PLAYER_HEIGHT px tall (width keeps its proportions), feet at the bottom centre of the player hitbox (34x46). It may spill outside the hitbox; HITBOX_OUTLINE_ON shows it." },
+  "catcher_soft": { "file": "catcher_soft.png", "fit": "Drawn ART_CATCHER_SOFT_HEIGHT px tall (width keeps its proportions), wall end on the LEFT and top edge flush with the catcher hitbox top (126x18); mirrored for right-wall catchers. The top edge is what the player lands on. In the climb the baker strangers are drawn as this same image, standing, at ART_STRANGER_SCALE times that height." },
+  "catcher_springy": { "file": "catcher_springy.png", "fit": "Like catcher_soft, at ART_CATCHER_SPRINGY_HEIGHT. The blacksmith strangers use it in the climb." },
+  "catcher_sideways": { "file": "catcher_sideways.png", "fit": "Like catcher_soft, at ART_CATCHER_SIDEWAYS_HEIGHT. The kid strangers use it in the climb." },
+  "wall_tile": { "file": "wall_tile.png", "fit": "Tiled down both side walls, scaled so one tile spans the wall's width (60px)." },
+  "window": { "file": "window.png", "fit": "Centred on every window, proportions kept: ART_WINDOW_HEIGHT px tall on the two back-wall windows of each floor (54x91 box), scaled down with the box on the catcher window in each side wall (42x52)." },
+  "background": { "file": "background.png", "fit": "Behind everything, scaled to the canvas width (540) and tiled down the whole tower in world space." }
+}

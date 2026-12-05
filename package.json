@@ -1,0 +1,30 @@
+{
+  "name": "who-catches-you",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run typecheck && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit && tsc --noEmit -p tsconfig.node.json",
+    "cutout": "node scripts/cutout.ts",
+    "soak": "node scripts/soak.ts",
+    "tables": "node scripts/tables.ts",
+    "check:browsers": "node scripts/browser-check.ts",
+    "promo": "node scripts/promo.ts",
+    "check:audio": "node scripts/audio-check.ts"
+  },
+  "dependencies": {
+    "phaser": "^3.90.0",
+    "tone": "^15.1.22"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "lil-gui": "^0.21.0",
+    "playwright": "^1.65.1",
+    "sharp": "^0.35.5",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.8"
+  }
+}
